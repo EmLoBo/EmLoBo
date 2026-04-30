@@ -1,36 +1,37 @@
-# Hi there, I'm Maja! 👋
+# Maja Łobodziec
 
-## 🚀 Android & Java Developer from Poland
+## Android Developer · Kotlin & Java · Wrocław, Poland
 
-I'm an Android developer passionate about building clean, user-friendly mobile applications. Currently focused on mastering modern Android development with Jetpack Compose and expanding my mobile portfolio.
+Android developer with 3 years of production experience and a strong Java background. I work in a small cross-functional team alongside backend developers, which means I deal with API design, contracts, and integration daily — not just the UI layer. Currently expanding into Jetpack Compose and AI agent development.
 
-## 💼 What I Do
+---
 
--  Developed and maintained Android app used by 30+ company operators daily
--  Develop and maintain Java backend systems with Spring & Maven
--  Focus on MVVM architecture, clean code, and practical solutions
--  Currently transitioning from XML to Jetpack Compose
+## 🛠 Stack
 
-## 🛠️ Tech Stack
+Kotlin
+Java
+Android SDK
+Jetpack Compose
+MVVM
+Room
+Retrofit
+Hilt / Dagger
+Coroutines & Flow
+XML layouts
+Spring
+Maven
+Python
+LLM agents
+Git
+Azure DevOps
+Gradle
+Android Studio
 
-**Mobile Development:**
+## 📌 Highlights
 
-Kotlin • Java • Android SDK • Jetpack • MVVM • XML Layouts • SQLite • Room • Dagger • Retrofit • JSON • REST APIs
+- Production Android app used daily by 30+ operators — 3 years of active development and maintenance - Strong Java foundation: backend collaboration with Spring/Maven teams, REST API design and integration - Kotlin-first development: MVVM, Jetpack, Room, Retrofit, Coroutines, Hilt - Building AI agents in Python as a side track — LLM tool-calling, ReAct loops, multi-agent pipelines
 
-**Backend & Tools:**
-
-Java • Spring • Maven • SQL • Git • Gradle • Android Studio • IntelliJ • Eclipse • Azure DevOps
-
-**Currently Learning:**
-
-Jetpack Compose 🔥 • Kotlin Coroutines & Flow • Hilt • Clean Architecture
-
-## 🎯 Currently Working On
-
-Building a modern Android portfolio with:
-- 🌤️ App with Jetpack Compose
-
-## 📫 Let's Connect
+## 📫 Contact
 
 - 💼 [LinkedIn](https://linkedin.com/in/maja-lobodziec)
 - 📧 maja.lobodziec@gmail.com
