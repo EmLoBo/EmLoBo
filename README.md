@@ -14,8 +14,9 @@ handing the problem over. Production debugging and log analysis are where I am s
 
 **[FlowerbedApp](https://github.com/EmLoBo/FlowerbedApp)** — Kotlin · Jetpack Compose · Hilt · Room · Retrofit
 Garden planning app built from scratch: plant search against the [Trefle](https://trefle.io) API,
-user-defined flowerbed projects, and weather alerts from the Polish [Edwin](https://www.edwin.gov.pl)
-meteo service. In active development, targeting a Google Play release.
+user-defined flowerbed projects, current conditions from [Open-Meteo](https://open-meteo.com) and
+official [IMGW](https://danepubliczne.imgw.pl) meteo warnings matched to the user's voivodeship.
+In active development, targeting a Google Play release.
 
 **[BookApp](https://github.com/EmLoBo/BookApp)** — Kotlin · Jetpack Compose · Hilt · kotlinx-serialization
 Clean Architecture reference project with a typed `DataError` → `Resource<T>` error model
