@@ -46,7 +46,7 @@ and unit-tested use cases.
 **Backend** Spring Boot · REST · Java · Maven
 **Databases** PostgreSQL · SQLite · SQL Server
 **Tools** Git · Azure DevOps · pgAdmin · SSMS
-**Also** Python (LLM agents) · SQL · basic Docker
+**Also** Python (LLM agents) · SQL
 
 ---
 
